@@ -1,0 +1,60 @@
+Animated Letter Jump Effect
+
+This project demonstrates an interactive letter animation effect using HTML, CSS, and JavaScript. Each letter responds to user interaction by triggering a smooth jump-and-scale animation, creating an engaging visual experience.
+
+#------------------------------------------------------------------------
+
+✨ Features
+
+Click-based letter animation
+
+Smooth CSS keyframe transitions
+
+Simple and clean UI
+
+Fully responsive and lightweight
+
+#------------------------------------------------------------------------
+
+🛠️ Technologies Used
+
+HTML5 – Structure
+
+CSS3 – Styling and animations
+
+JavaScript (Vanilla) – Event handling and interactivity
+
+#------------------------------------------------------------------------
+
+🚀 How It Works
+
+Each letter is wrapped inside a <span> element
+
+On click, a CSS class is toggled using JavaScript
+
+The class triggers a keyframe animation that moves, rotates, and scales the letter
+
+📂 Project Structure
+├── index.html
+├── indext.css
+├── file.js
+
+
+#------------------------------------------------------------------------
+▶️ Usage
+
+Clone or download the project
+
+Open index.html in your browser
+
+Click on any letter to see the animation
+
+#------------------------------------------------------------------------
+
+📌 Use Cases
+
+Learning CSS animations
+
+Practicing DOM manipulation
+
+Creative text or logo effects for websites

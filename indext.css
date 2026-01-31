@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: antiquewhite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  cursor: pointer;
+}
+
+span {
+  display: inline-block;
+  font-size: 11rem;
+  color: darkblue;
+  font-weight: bolder;
+}
+
+span.active {
+  animation: jump 2s ease-in-out;
+}
+
+@keyframes jump {
+  0% {
+    
+    transform: translate(0px, 0px) rotate(180deg);
+  }
+
+  100% {
+    transform: scale(2) translate(0px, -100px);
+  }
+}
